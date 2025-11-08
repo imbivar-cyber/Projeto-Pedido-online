@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Doce Sabor - Sistema de Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🥖 Padaria Doce Sabor - A sua Padaria do Bairro</h1>
+        <p id="msg-boas-vindas">Bem-vindo(a)! Faça seu pedido.</p>
+    </header>
+
+    <main>
+        <section id="sistema-pedidos">
+            <h2>🛒 Novo Pedido</h2>
+            <form id="form-pedido">
+                <label for="input-nome">Seu Nome:</label>
+                <input type="text" id="input-nome" placeholder="Digite seu nome" required>
+                
+                <label for="input-busca">🔍 Buscar Produto:</label>
+                <input type="text" id="input-busca" placeholder="Digite para filtrar produtos">
+
+                <label for="select-produto">Produto:</label>
+                <select id="select-produto" required>
+                    </select>
+                
+                <label for="input-quantidade">Quantidade:</label>
+                <input type="number" id="input-quantidade" value="1" min="1" required>
+
+                <label for="input-pago">Valor Pago (para Troco):</label>
+                <input type="number" id="input-pago" value="0" min="0" required>
+                
+                <button type="button" id="btn-adicionar">➕ Adicionar ao Carrinho</button>
+            </form>
+        </section>
+
+        <section id="carrinho-e-calculos">
+            <h2>🛍️ Seu Carrinho</h2>
+            <ul id="lista-carrinho">
+                </ul>
+            
+            <div id="resumo-calculos">
+                <p>Subtotal: <span id="subtotal">R$ 0,00</span></p>
+                <p>Desconto: <span id="desconto">R$ 0,00</span></p>
+                <p>Taxa de Entrega: <span id="taxa-entrega">R$ 0,00</span></p>
+                <h3>Total a Pagar: <span id="total-pagar">R$ 0,00</span></h3>
+                <p>Troco Estimado: <span id="troco">R$ 0,00</span></p>
+                <p>Pontos de Fidelidade: <span id="pontos-fidelidade">0</span> pontos</p>
+            </div>
+            
+            <button type="button" id="btn-finalizar">✅ Finalizar Pedido</button>
+            <button type="button" id="btn-limpar">🗑️ Limpar Carrinho</button>
+        </section>
+
+        <section id="conversor-moeda">
+            <h2>🌍 Conversor de Moeda</h2>
+            <input type="number" id="input-real" placeholder="Valor em R$">
+            <p>Em Dólar: <span id="valor-dolar">US$ 0,00</span></p>
+            <p>Em Euro: <span id="valor-euro">€ 0,00</span></p>
+        </section>
+    </main>
+    
+    <aside id="painel-admin">
+        <h2>📊 Painel Administrativo</h2>
+        <p>Produto Mais Vendido: <span id="admin-mais-vendido">N/A</span></p>
+        <p>Estoque do Pão Francês: <span id="admin-estoque-pao">N/A</span></p>
+    </aside>
+
+    <script src="script.js"></script>
+    <script src="testes.js"></script>
+    </body>
+</html>

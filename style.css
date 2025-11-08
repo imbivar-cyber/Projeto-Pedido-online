@@ -1,0 +1,115 @@
+/* ===================================
+// ARQUIVO: styles.css
+// ESTILO BÁSICO DA INTERFACE
+// =================================== */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #aca6a6;
+    color: #1f1f1f;
+}
+
+header {
+    background-color: #994040;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #ebbd68;
+    text-align: center;
+}
+
+h1 {
+    color: #eceae8; /* Marrom de pão */
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section, aside {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 300px;
+}
+
+#carrinho-e-calculos, #painel-admin {
+    background-color: #fff8e1; /* Cor mais clara para destaque */
+}
+
+/* Formulário */
+#form-pedido label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#form-pedido input, #form-pedido select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que padding não estoure a largura */
+}
+
+button {
+    background-color: #f29c01;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e08c00;
+}
+
+/* Carrinho */
+#lista-carrinho {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-carrinho li {
+    background-color: #fcfcfc;
+    padding: 8px;
+    border-bottom: 1px dashed #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#resumo-calculos h3 {
+    color: #8b4513;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+.btn-remover {
+    background-color: #e74c3c;
+    color: white;
+    width: auto;
+    padding: 5px 10px;
+    margin-left: 10px;
+}
+.btn-remover:hover {
+    background-color: #c0392b;
+}
+
+.btn-favorito {
+    background: none;
+    border: none;
+    color: #f29c01;
+    width: auto;
+    padding: 5px;
+}
